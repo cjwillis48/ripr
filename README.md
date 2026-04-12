@@ -1,2 +1,2 @@
-# ripr
-RIPr is a multi-tenant data streaming and materialization platform
+# SLAPr
+SLAPr (Stream, Load, And Process) is a multi-tenant data streaming and materialization platform
